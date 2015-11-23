@@ -1,4 +1,4 @@
-The theory of operation of SystemC-WMS was published in:
+## The theory of operation of SystemC-WMS was published in:
 
 [SystemC-WMS: wave mixed signal simulator for non-linear heterogeneous systems](http://inderscience.metapress.com/content/3h14078524m26388/)
 by Giorgio Biagetti, Mauro Ballicchia, Massimo Conti, Simone Orcioni, Marco Giammarini 
