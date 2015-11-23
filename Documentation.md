@@ -1,7 +1,6 @@
 ### The theory of operation of SystemC-WMS was published in:
 
-[SystemC-WMS: wave mixed signal simulator for non-linear heterogeneous systems](http://inderscience.metapress.com/content/3h14078524m26388/)
-by Giorgio Biagetti, Mauro Ballicchia, Massimo Conti, Simone Orcioni, Marco Giammarini 
+Giorgio Biagetti, Mauro Ballicchia, Massimo Conti, Simone Orcioni, Marco Giammarini, [SystemC-WMS: wave mixed signal simulator for non-linear heterogeneous systems](http://inderscience.metapress.com/content/3h14078524m26388/) International Journal of Embedded Systems, Volume 6, Issue 4, 2014. DOI: 10.1504/IJES.2014.064982 
 
 Abstract: The present paper proposes a methodology for extending SystemC to mixed signal heterogeneous systems. To that end, a method for modelling analogue modules using wave quantities is proposed, and a new kind of port and channel is defined. This class library is plugged directly on top of the standard SystemC kernel, so as to allow a seamless integration with the pre-existing simulation environment, and is designed to permit total interconnection freedom between analogue modules to ease the development of reusable analogue libraries. Moreover, this allows for a uniform treatment of heterogeneous domains. To highlight all these aspects, a buck-converter with digital control and an induction motor were simulated.
     Keywords: SystemC, SystemC-WMS, mixed signal simulation, system level simulation
